@@ -1,48 +1,65 @@
 # Word Batch Support
 
-Word Batch is a cozy word puzzle: build words from a rack of letter tiles to fill your batch, then
-bank your Coins or push your luck for one more before the oven burns it. No countdown clock — the
-pressure is all yours.
+Word Batch is a cozy word puzzle: build words from a rack of letter tiles to fill your batch, then serve it for Coins or push your luck for one more word before the oven burns it. No countdown clock.
 
-## Common questions
+## Purchases
 
-**How do I play?**
-Tap letters on the rack to spell a word, then tap Bake Word to add it to your batch — longer words
-and a hotter oven score more. Each bake heats the oven, and a hot oven starts dropping Burnt tiles
-onto your rack. Let three Burnt tiles pile up at once and the batch burns, forfeiting whatever you
-haven't banked. At any point you can tap Serve Batch to lock in your points as Coins. Banking is
-always safe; pushing for one more word is the gamble.
+**How do I get my purchases back?**  
+Tap **Restore Purchases** in Settings, or on the Coins tab of the Shop, signed into the Apple Account you bought with. It restores Baker's Club and the Starter Box.
 
-**What are Recipes, Tile Skins, and Boosts?**
-Coins earned from banked batches are spent in the Shop. Recipes are run modifiers you equip before a
-round (like a second chance after a burn, or a free rack refresh). Boosts are one-shot helpers you
-use mid-round (like cooling a Burnt tile or turning a tile into a wildcard). Tile Skins are purely
-cosmetic — cookies, gingerbread, frosted mint, and more.
+**What is Baker's Club?**  
+A one-time purchase, not a subscription: 50% more Coins on every batch you serve, the Croissant Tile Skin, and Past bakes, where you can play Daily Bakes you missed, once each. It isn't shared through Family Sharing.
 
-**What is Baker Level?**
-Every batch you bank adds to your lifetime points, which raise your Baker Level over time. It's
-shown on the menu and in Stats, and it has its own Game Center leaderboard.
+**What is the Starter Box?**  
+A one-time purchase of Coins and the Double Chocolate Tile Skin. If you already own that skin you get extra Coins instead. It can be received once per Apple Account.
 
-**I bought a Coin pack but my balance didn't update.**
-Force-quit and relaunch the app; your balance is saved locally and should reflect the purchase. If
-it still looks wrong, make sure Settings ▸ [your name] ▸ iCloud is signed in on the device where you
-made the purchase, and try again — App Store purchases can occasionally take a moment to finish
-processing.
+**Can Coin packs be restored?**  
+No. A Coin pack is used up when bought. Your Coin balance itself syncs through iCloud.
 
-**Will I lose my Coins and purchases if I get a new phone?**
-No. As long as you're signed into the same iCloud account, your Coins, purchases, stats, and unlocks
-sync automatically and will be there on a new device or after reinstalling. You can also tap
-Settings ▸ Restore from iCloud in the app to pull them back manually.
+**I bought something and it didn't arrive.**  
+Force-quit and reopen the app; a purchase can take a moment to finish. For Baker's Club or the Starter Box, then tap Restore Purchases. Still missing? Email us.
 
-**Game Center isn't showing my scores.**
-Game Center is optional. Make sure you're signed in via iOS Settings ▸ Game Center, then relaunch
-Word Batch — leaderboard and achievement submissions happen automatically in the background once
-you're signed in.
+**How do I ask for a refund?**  
+Refunds are handled by Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
-**Sound or haptics stopped working.**
-Check Settings inside the app — Sound Effects and Haptics each have their own toggle. If a toggle is
-on but still silent, make sure your device isn't in silent mode, then try force-quitting and
-relaunching the app.
+## Playing
+
+**How do I play?**  
+Tap letters on the rack to spell a word, then tap Bake Word to add it to your batch. Longer words and a hotter oven score more. A hot oven starts dropping Burnt tiles; if three pile up, the batch burns and you lose what you haven't served. Burning never takes away Coins, Recipes or Tile Skins you already have. Tap Serve Batch to turn your points into Coins.
+
+**What are Recipes, Tile Skins and Boosts?**  
+Recipes change how a round plays, Boosts are one-shot helpers during a round, and Tile Skins change how your tiles look. All are bought with Coins in the Shop, except the Croissant skin, which comes with Baker's Club.
+
+**What is the Daily Bake?**  
+One batch a day with the same starting letters for everyone. A new one starts at 08:00 UTC. You get one try.
+
+**What is a Streak Saver?**  
+Bought with Coins in the Shop, it keeps your Daily streak through one missed day. You can hold one at a time.
+
+**How do challenges work?**  
+Serve an English endless batch without Recipes or paid Boosts and you can send a friend a code. They play the same letters and try to beat your score. Enter a friend's code with the Challenge button on the menu.
+
+**How do I add the widget?**  
+Touch and hold your Home Screen, add a widget, and search for Word Batch.
+
+## Languages
+
+**Which languages can I use?**  
+The app is available in English, Spanish, French, German, Brazilian Portuguese, Japanese and Korean, following your iPhone's language. The words you spell are English.
+
+**Can I spell French words?**  
+Yes, as a beta: choose Français under Words in Settings. It applies to endless batches; the Daily Bake and challenges stay in English. See the [French word list and its source](french-words.html).
+
+## Troubleshooting
+
+**Will I lose my progress on a new phone?**  
+If you're signed into the same iCloud account, your Coins, progress and statistics sync automatically. You can also tap Restore from iCloud in Settings. For Baker's Club and the Starter Box, use Restore Purchases.
+
+**Game Center isn't showing my scores.**  
+Game Center is optional. Check that you're signed in under iOS Settings ▸ Game Center, then reopen Word Batch.
+
+**Haptics aren't working.**  
+Check the Haptics switch in the app's Settings, then reopen the app.
 
 ## Still stuck?
 

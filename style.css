@@ -160,3 +160,29 @@ footer {
   .links a.primary { color: #1E160E; }
   .links a.secondary { color: var(--text-primary); }
 }
+
+/* Every page holds all languages; the <html lang> set by the page's script picks one. */
+.lang { display: none; }
+html[lang="en"] [data-l="en"],
+html[lang="es"] [data-l="es"],
+html[lang="fr"] [data-l="fr"],
+html[lang="de"] [data-l="de"],
+html[lang="pt-BR"] [data-l="pt-BR"],
+html[lang="ja"] [data-l="ja"],
+html[lang="ko"] [data-l="ko"] { display: block; }
+.languages {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 14px;
+  margin-bottom: 24px;
+  font-size: 0.85rem;
+}
+.languages a { color: var(--text-secondary); text-decoration: none; }
+html[lang="en"] [data-l-link="en"],
+html[lang="es"] [data-l-link="es"],
+html[lang="fr"] [data-l-link="fr"],
+html[lang="de"] [data-l-link="de"],
+html[lang="pt-BR"] [data-l-link="pt-BR"],
+html[lang="ja"] [data-l-link="ja"],
+html[lang="ko"] [data-l-link="ko"] { color: var(--accent); font-weight: 700; }
